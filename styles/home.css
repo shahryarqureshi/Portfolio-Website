@@ -1,0 +1,18 @@
+body {
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #f8b400;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #333;
+  }
+  
